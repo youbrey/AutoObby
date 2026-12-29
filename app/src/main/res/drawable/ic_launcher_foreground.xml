@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Checkerboard base tile frame -->
+    <path
+        android:fillColor="#FF2E43"
+        android:pathData="M34,54 L54,44 L54,64 L34,74 Z" />
+    <path
+        android:fillColor="#FFD600"
+        android:pathData="M54,44 L74,54 L74,74 L54,64 Z" />
+    <path
+        android:fillColor="#FFD600"
+        android:pathData="M34,54 L54,44 L34,34 Z" />
+    <path
+        android:fillColor="#FFD600"
+        android:pathData="M34,74 L54,64 L74,74 L54,84 Z" />
+    <path
+        android:fillColor="#FF2E43"
+        android:pathData="M54,44 L74,54 L74,34 Z" />
+    <!-- Glowing emerald jump chevron rising over hazard red -->
+    <path
+        android:fillColor="#00E676"
+        android:pathData="M54,23 L70,41 L62,41 L62,56 L46,56 L46,41 L38,41 Z" />
+    <!-- Center tactical inner notch -->
+    <path
+        android:fillColor="#0E1117"
+        android:pathData="M54,32 L60,40 L57,40 L57,49 L51,49 L51,40 L48,40 Z" />
+</vector>

@@ -1,0 +1,6 @@
+{
+  "name": "ObbyPilot",
+  "description": "Floating overlay interaktif pendeteksi jalur aman papan catur kuning-merah dan asisten lompat otomatis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

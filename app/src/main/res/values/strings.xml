@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">ObbyPilot</string>
+    <string name="accessibility_service_label">ObbyPilot Auto Lompat</string>
+    <string name="accessibility_service_description">Menjalankan ketukan tombol lompat dan geseran joystick otomatis berdasarkan deteksi jalur aman papan catur kuning-merah di atas layar game.</string>
+    <string name="notification_channel_name">Kontrol Floating ObbyPilot</string>
+    <string name="notification_channel_desc">Menampilkan status jendela mengambang dan deteksi jalur aman aktif.</string>
+    <string name="notification_title">ObbyPilot Aktif</string>
+    <string name="notification_text_standby">Siaga — ketuk bubble mengambang untuk mulai memindai jalur.</string>
+    <string name="notification_text_scanning">Memindai jalur aman kuning-merah secara langsung…</string>
+    <string name="notification_text_auto">Mode Auto Lompat AKTIF — menjaga langkah di ubin kuning.</string>
+
+    <string name="tab_dashboard">Dasbor</string>
+    <string name="tab_calibration">Kalibrasi</string>
+    <string name="tab_automation">Otomasi</string>
+    <string name="tab_guide">Panduan</string>
+
+    <string name="action_start_overlay">Aktifkan Floating Window</string>
+    <string name="action_stop_overlay">Matikan Floating Window</string>
+    <string name="action_grant">Izinkan</string>
+    <string name="action_open_settings">Buka Setelan</string>
+    <string name="action_save_calibration">Simpan Kalibrasi</string>
+    <string name="action_pick_screenshot">Pilih Screenshot</string>
+    <string name="action_launch_roblox">Buka Roblox</string>
+    <string name="action_test_jump">Uji Lompat</string>
+    <string name="action_reset_default">Reset Default</string>
+</resources>
